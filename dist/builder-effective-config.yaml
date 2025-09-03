@@ -1,0 +1,9 @@
+directories:
+  output: dist
+  buildResources: build
+appId: com.yourcompany.restaurantapp
+productName: RestaurantManagementApp
+win:
+  target: nsis
+files: []
+electronVersion: 29.4.6

@@ -1,0 +1,27 @@
+{
+  "name": "restaurant-management-app",
+  "version": "1.0.0",
+  "description": "A restaurant management desktop app using Electron and SQLite",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "NODE_ENV=development electron .",
+    "build": "electron-builder",
+    "rebuild": "electron-rebuild"
+  },
+  "devDependencies": {
+    "electron": "^29.0.0",
+    "electron-builder": "^24.13.3",
+    "electron-rebuild": "^3.2.9"
+  },
+  "dependencies": {
+    "sqlite3": "^5.1.7"
+  },
+  "build": {
+    "appId": "com.yourcompany.restaurantapp",
+    "productName": "RestaurantManagementApp",
+    "win": {
+      "target": "nsis"
+    }
+  }
+}

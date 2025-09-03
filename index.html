@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1000, initial-scale=1.0">
+  <title>Restaurant Management App</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div class="header-bar">
+      <h1 class="main-title">Restaurant Management App</h1>
+      <div id="date-time" class="date-time"></div>
+    </div>
+    <div id="login-container" class="card">
+      <h2>Login</h2>
+      <form id="login-form">
+        <div class="login-type">
+          <label><input type="radio" name="login-type" value="admin" checked> Admin</label>
+          <label><input type="radio" name="login-type" value="staff"> Staff</label>
+        </div>
+        <input type="text" id="username" placeholder="Username" required>
+        <input type="password" id="password" placeholder="Password" required>
+        <button type="submit" class="btn-primary">Login</button>
+      </form>
+      <div id="login-error" class="error"></div>
+    </div>
+    <div id="app" style="display:none;"></div>
+    <div id="cashier" style="display:none;"></div>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>
